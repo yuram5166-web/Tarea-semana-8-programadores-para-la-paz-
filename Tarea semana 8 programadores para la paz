@@ -1,0 +1,44 @@
+Pregunta 1
+¿Qué es un sistema operativo?
+A. Un programa que navega en internet
+✔️B. El software que administra el hardware y permite ejecutar programas
+C. Un archivo de texto
+D. Un servidor web
+Pregunta 2
+¿Cuál de los siguientes es un sistema operativo de código abierto?
+✔️A. Ubuntu
+B. Windows
+C. iOS
+D. Chrome
+Pregunta 3
+¿Qué es la terminal en un sistema Linux?
+A. Una aplicación para editar imágenes
+✔️B. Una interfaz que permite ejecutar comandos directamente en el sistema
+C. Un navegador web
+D. Un antivirus
+Pregunta 4
+¿Cuál de las siguientes prácticas mejora la seguridad digital?
+A. Compartir contraseñas con todos
+✔️B. Usar contraseñas fuertes y proteger credenciales
+C. Guardar claves en archivos públicos
+D. Desactivar controles de seguridad
+Prácticas básicas de seguridad digital 
+echo "1. Proteger contraseñas." > buenas-practicas.txt
+echo "2. No compartir credenciales." >> buenas-practicas.txt
+echo "3. Mantener el software actualizado." >> buenas-practicas.txt
+cat buenas-practicas.txt
+5 Prácticas de seguridad que deberían aplicarse en una plataforma digital comunitaria 
+1. Proteger las contraseñas con claves seguras y únicas.
+2. No compartir credenciales de acceso con otras personas.
+3. Mantener el software y la plataforma siempre actualizados.
+4. Realizar copias de seguridad periódicas de la información.
+5. Controlar y limitar el acceso a los datos según los permisos de cada usuario.
+¿Por qué la seguridad digital es importante para proteger plataformas tecnológicas
+que usan comunidades o procesos participativos?
+La seguridad digital es importante porque protege la información de las personas que
+usan una plataforma comunitaria. También evita que personas no autorizadas accedan a
+los datos o los modifiquen. Una plataforma segura genera confianza y permite que más personas 
+participen sin temor. Además, ayuda a prevenir ataques informáticos y la pérdida de información.
+Mantener el sistema actualizado y usar contraseñas seguras mejora la protección. De esta manera,
+la comunidad puede comunicarse y trabajar de forma segura. La seguridad digital fortalece la participación
+y el respeto entre los usuarios. Por eso, es un aspecto esencial en cualquier plataforma tecnológica.
